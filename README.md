@@ -6,7 +6,7 @@
 ## 监控运行
 ### 1.在wechat.py输入自己的微信key
 获取key教程见：https://api.autodl.com/docs/msg/
-monitor.sh与wechat.py脚本文件夹目录，打开终端
+monitor.sh与wechat.py脚本文件夹同目录，打开终端
 ### 2.第一次输入
 chmod +x monitor.sh
 nohup ./monitor.sh > monitor.log 2>&1 &
