@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # --- 用户配置 ---
-# 注意：PUSH_TOKEN在 wechat.py 脚本中修改
+# 注意：PUSH_TOKEN在 wechat.py 脚本中修改 注释修改
 
 # GPU占用率阈值 (低于此值视为空闲) 20%
 GPU_THRESHOLD=20
